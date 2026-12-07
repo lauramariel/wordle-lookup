@@ -1995,3 +1995,4 @@
 {"id":1171,"solution":"radar","print_date":"2026-12-03","days_since_launch":1993,"editor":"Tracy Bennett"}
 {"id":1883,"solution":"fight","print_date":"2026-12-04","days_since_launch":1994,"editor":"Tracy Bennett"}
 {"id":711,"solution":"cress","print_date":"2026-12-05","days_since_launch":1995,"editor":"Tracy Bennett"}
+{"id":1940,"solution":"rally","print_date":"2026-12-06","days_since_launch":1996,"editor":"Tracy Bennett"}
